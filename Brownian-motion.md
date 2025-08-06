@@ -1,3 +1,6 @@
+
+
+
 ```python
 # Brownian motion: a random walk
 import numpy as np
